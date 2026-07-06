@@ -5,6 +5,9 @@
       "labelset": "neurotransmitter",
       "cell_label": "Glut",
       "cell_set_accession": "CS20251031_NEUR_0001",
+      "cell_ontology_term_id": "CL:0000679",
+      "cell_ontology_term": "glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) neurotransmitter 'Glut' (CS20230722_NEUR_Glut): 99.4% of that v1 neurotransmitter's cells (among 1,980,986 shared with v2) fall in this v2 neurotransmitter.",
       "author_annotation_fields": {
         "_id": "1",
         "_order": "1000"
@@ -23,6 +26,9 @@
       "labelset": "class",
       "cell_label": "001 IT-ET Glut",
       "cell_set_accession": "CS20251031_CLAS_0001",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '01 IT-ET Glut' (CS20230722_CLAS_01): 100.0% of that v1 class's cells (among 1,050,745 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0001",
       "author_annotation_fields": {
         "_id": "3",
@@ -33,6 +39,9 @@
       "labelset": "subclass",
       "cell_label": "001 L2/3-IT-RSP_Glut",
       "cell_set_accession": "CS20251031_SUBC_0001",
+      "cell_ontology_term_id": "CL:4030059",
+      "cell_ontology_term": "L2/3 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '020 L2/3 IT RSP Glut' (CS20230722_SUBC_020): 94.1% of that v1 subclass's cells (among 33,261 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "4",
@@ -63,6 +72,9 @@
       "labelset": "neurotransmitter",
       "cell_label": "GABA",
       "cell_set_accession": "CS20251031_NEUR_0002",
+      "cell_ontology_term_id": "CL:0000617",
+      "cell_ontology_term": "GABAergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) neurotransmitter 'GABA' (CS20230722_NEUR_GABA): 99.3% of that v1 neurotransmitter's cells (among 805,569 shared with v2) fall in this v2 neurotransmitter.",
       "author_annotation_fields": {
         "_id": "7",
         "_order": "7000"
@@ -81,6 +93,9 @@
       "labelset": "class",
       "cell_label": "002 NP-CT-L6b Glut",
       "cell_set_accession": "CS20251031_CLAS_0002",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '02 NP-CT-L6b Glut' (CS20230722_CLAS_02): 99.8% of that v1 class's cells (among 294,056 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0001",
       "author_annotation_fields": {
         "_id": "9",
@@ -91,6 +106,9 @@
       "labelset": "subclass",
       "cell_label": "002 L2/3-IT-CTX_Glut",
       "cell_set_accession": "CS20251031_SUBC_0002",
+      "cell_ontology_term_id": "CL:4030059",
+      "cell_ontology_term": "L2/3 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '007 L2/3 IT CTX Glut' (CS20230722_SUBC_007): 89.0% of that v1 subclass's cells (among 160,836 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "10",
@@ -139,6 +157,9 @@
       "labelset": "class",
       "cell_label": "003 OB-CR Glut",
       "cell_set_accession": "CS20251031_CLAS_0003",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '03 OB-CR Glut' (CS20230722_CLAS_03): 100.0% of that v1 class's cells (among 4,611 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0001",
       "author_annotation_fields": {
         "_id": "15",
@@ -149,6 +170,9 @@
       "labelset": "subclass",
       "cell_label": "003 L4/5-IT-CTX_Glut",
       "cell_set_accession": "CS20251031_SUBC_0003",
+      "cell_ontology_term_id": "CL:4030062",
+      "cell_ontology_term": "L4/5 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '006 L4/5 IT CTX Glut' (CS20230722_SUBC_006): 89.2% of that v1 subclass's cells (among 351,643 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "16",
@@ -197,6 +221,9 @@
       "labelset": "class",
       "cell_label": "004 DG-IMN Glut",
       "cell_set_accession": "CS20251031_CLAS_0004",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '04 DG-IMN Glut' (CS20230722_CLAS_04): 100.0% of that v1 class's cells (among 81,877 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0001",
       "author_annotation_fields": {
         "_id": "21",
@@ -255,6 +282,9 @@
       "labelset": "class",
       "cell_label": "005 OB-IMN GABA",
       "cell_set_accession": "CS20251031_CLAS_0005",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '05 OB-IMN GABA' (CS20230722_CLAS_05): 99.9% of that v1 class's cells (among 105,000 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0002",
       "author_annotation_fields": {
         "_id": "27",
@@ -265,6 +295,9 @@
       "labelset": "subclass",
       "cell_label": "005 L6-IT-CTX_Glut",
       "cell_set_accession": "CS20251031_SUBC_0005",
+      "cell_ontology_term_id": "CL:4030065",
+      "cell_ontology_term": "L6 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '004 L6 IT CTX Glut' (CS20230722_SUBC_004): 93.0% of that v1 subclass's cells (among 105,517 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "28",
@@ -313,6 +346,9 @@
       "labelset": "class",
       "cell_label": "006 CTX-CGE GABA",
       "cell_set_accession": "CS20251031_CLAS_0006",
+      "cell_ontology_term_id": "CL:4023064",
+      "cell_ontology_term": "caudal ganglionic eminence derived interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '06 CTX-CGE GABA' (CS20230722_CLAS_06): 99.9% of that v1 class's cells (among 132,751 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0002",
       "author_annotation_fields": {
         "_id": "33",
@@ -371,6 +407,9 @@
       "labelset": "class",
       "cell_label": "007 CTX-MGE GABA",
       "cell_set_accession": "CS20251031_CLAS_0007",
+      "cell_ontology_term_id": "CL:4023069",
+      "cell_ontology_term": "medial ganglionic eminence derived GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '07 CTX-MGE GABA' (CS20230722_CLAS_07): 99.2% of that v1 class's cells (among 112,493 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0002",
       "author_annotation_fields": {
         "_id": "39",
@@ -429,6 +468,9 @@
       "labelset": "class",
       "cell_label": "008 CNU-MGE GABA",
       "cell_set_accession": "CS20251031_CLAS_0008",
+      "cell_ontology_term_id": "CL:4023063",
+      "cell_ontology_term": "medial ganglionic eminence derived interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '08 CNU-MGE GABA' (CS20230722_CLAS_08): 97.3% of that v1 class's cells (among 18,204 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0002",
       "author_annotation_fields": {
         "_id": "45",
@@ -487,6 +529,9 @@
       "labelset": "class",
       "cell_label": "009 CNU-LGE GABA",
       "cell_set_accession": "CS20251031_CLAS_0009",
+      "cell_ontology_term_id": "CL:4023035",
+      "cell_ontology_term": "lateral ganglionic eminence derived neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '09 CNU-LGE GABA' (CS20230722_CLAS_09): 99.9% of that v1 class's cells (among 112,876 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0002",
       "author_annotation_fields": {
         "_id": "51",
@@ -497,6 +542,9 @@
       "labelset": "subclass",
       "cell_label": "009 IT-AON-TT-DP_Glut",
       "cell_set_accession": "CS20251031_SUBC_0009",
+      "cell_ontology_term_id": "CL:4023008",
+      "cell_ontology_term": "intratelencephalic-projecting glutamatergic cortical neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '010 IT AON-TT-DP Glut' (CS20230722_SUBC_010): 92.2% of that v1 subclass's cells (among 31,948 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "52",
@@ -536,6 +584,9 @@
       "labelset": "class",
       "cell_label": "010 LSX GABA",
       "cell_set_accession": "CS20251031_CLAS_0010",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '10 LSX GABA' (CS20230722_CLAS_10): 99.1% of that v1 class's cells (among 28,920 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0002",
       "author_annotation_fields": {
         "_id": "56",
@@ -595,6 +646,9 @@
       "labelset": "subclass",
       "cell_label": "011 L2-IT-PIR-ENTl_Glut",
       "cell_set_accession": "CS20251031_SUBC_0011",
+      "cell_ontology_term_id": "CL:4030059",
+      "cell_ontology_term": "L2/3 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '009 L2/3 IT PIR-ENTl Glut' (CS20230722_SUBC_009): 94.2% of that v1 subclass's cells (among 59,314 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "62",
@@ -644,6 +698,9 @@
       "labelset": "subclass",
       "cell_label": "012 L2-IT-ENT-po_Glut",
       "cell_set_accession": "CS20251031_SUBC_0012",
+      "cell_ontology_term_id": "CL:4030060",
+      "cell_ontology_term": "L2 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '011 L2 IT ENT-po Glut' (CS20230722_SUBC_011): 87.3% of that v1 subclass's cells (among 3,642 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "67",
@@ -674,6 +731,9 @@
       "labelset": "neurotransmitter",
       "cell_label": "GABA-Hist",
       "cell_set_accession": "CS20251031_NEUR_0013",
+      "cell_ontology_term_id": "CL:0011110",
+      "cell_ontology_term": "histaminergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) neurotransmitter 'Hist' (CS20230722_NEUR_Hist): 98.9% of that v1 neurotransmitter's cells (among 522 shared with v2) fall in this v2 neurotransmitter.",
       "author_annotation_fields": {
         "_id": "70",
         "_order": "70000"
@@ -723,6 +783,9 @@
       "labelset": "class",
       "cell_label": "014 CNU-HYa Glut",
       "cell_set_accession": "CS20251031_CLAS_0014",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '13 CNU-HYa Glut' (CS20230722_CLAS_13): 99.7% of that v1 class's cells (among 44,498 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0003",
       "author_annotation_fields": {
         "_id": "75",
@@ -733,6 +796,9 @@
       "labelset": "subclass",
       "cell_label": "014 L3-IT-ENT_Glut",
       "cell_set_accession": "CS20251031_SUBC_0014",
+      "cell_ontology_term_id": "CL:4030059",
+      "cell_ontology_term": "L2/3 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '008 L2/3 IT ENT Glut' (CS20230722_SUBC_008): 95.2% of that v1 subclass's cells (among 20,712 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "76",
@@ -803,6 +869,9 @@
       "labelset": "class",
       "cell_label": "016 HY Gnrh1 Glut",
       "cell_set_accession": "CS20251031_CLAS_0016",
+      "cell_ontology_term_id": "CL:0011111",
+      "cell_ontology_term": "hypothalamic gonadotropin-releasing hormone neuron (Mmus)",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '15 HY Gnrh1 Glut' (CS20230722_CLAS_15): 99.5% of that v1 class's cells (among 188 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0003",
       "author_annotation_fields": {
         "_id": "83",
@@ -852,6 +921,9 @@
       "labelset": "class",
       "cell_label": "017 HY MM Glut",
       "cell_set_accession": "CS20251031_CLAS_0017",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '16 HY MM Glut' (CS20230722_CLAS_16): 100.0% of that v1 class's cells (among 13,524 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0003",
       "author_annotation_fields": {
         "_id": "88",
@@ -901,6 +973,9 @@
       "labelset": "class",
       "cell_label": "018 MH-LH Glut",
       "cell_set_accession": "CS20251031_CLAS_0018",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '17 MH-LH Glut' (CS20230722_CLAS_17): 99.9% of that v1 class's cells (among 10,405 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0005",
       "author_annotation_fields": {
         "_id": "93",
@@ -950,6 +1025,9 @@
       "labelset": "class",
       "cell_label": "019 TH Glut",
       "cell_set_accession": "CS20251031_CLAS_0019",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '18 TH Glut' (CS20230722_CLAS_18): 100.0% of that v1 class's cells (among 112,761 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0005",
       "author_annotation_fields": {
         "_id": "98",
@@ -960,6 +1038,9 @@
       "labelset": "subclass",
       "cell_label": "019 L2-IT-PPP-APr_Glut",
       "cell_set_accession": "CS20251031_SUBC_0019",
+      "cell_ontology_term_id": "CL:4030060",
+      "cell_ontology_term": "L2 intratelencephalic projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '018 L2 IT PPP-APr Glut' (CS20230722_SUBC_018): 99.3% of that v1 subclass's cells (among 5,120 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "99",
@@ -999,6 +1080,9 @@
       "labelset": "class",
       "cell_label": "020 MB Glut",
       "cell_set_accession": "CS20251031_CLAS_0020",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '19 MB Glut' (CS20230722_CLAS_19): 81.7% of that v1 class's cells (among 118,349 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0004",
       "author_annotation_fields": {
         "_id": "103",
@@ -1048,6 +1132,9 @@
       "labelset": "class",
       "cell_label": "021 MB-TH-P GABA",
       "cell_set_accession": "CS20251031_CLAS_0021",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '20 MB GABA' (CS20230722_CLAS_20): 93.3% of that v1 class's cells (among 79,988 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0006",
       "author_annotation_fields": {
         "_id": "108",
@@ -1097,6 +1184,9 @@
       "labelset": "class",
       "cell_label": "022 MB Dopa",
       "cell_set_accession": "CS20251031_CLAS_0022",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '21 MB Dopa' (CS20230722_CLAS_21): 99.7% of that v1 class's cells (among 4,251 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0004",
       "author_annotation_fields": {
         "_id": "113",
@@ -1146,6 +1236,9 @@
       "labelset": "class",
       "cell_label": "023 MB-HB Sero",
       "cell_set_accession": "CS20251031_CLAS_0023",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '22 MB-HB Sero' (CS20230722_CLAS_22): 99.6% of that v1 class's cells (among 2,419 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0004",
       "author_annotation_fields": {
         "_id": "118",
@@ -1156,6 +1249,9 @@
       "labelset": "subclass",
       "cell_label": "023 L5-ET-CTX_Glut",
       "cell_set_accession": "CS20251031_SUBC_0023",
+      "cell_ontology_term_id": "CL:4023041",
+      "cell_ontology_term": "L5 extratelencephalic projecting glutamatergic cortical neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '022 L5 ET CTX Glut' (CS20230722_SUBC_022): 88.6% of that v1 subclass's cells (among 23,708 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "119",
@@ -1244,6 +1340,9 @@
       "labelset": "class",
       "cell_label": "025 MY-P sen Glut",
       "cell_set_accession": "CS20251031_CLAS_0025",
+      "cell_ontology_term_id": "CL:0000540",
+      "cell_ontology_term": "neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '24 MY Glut' (CS20230722_CLAS_24): 80.3% of that v1 class's cells (among 26,285 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0007",
       "author_annotation_fields": {
         "_id": "128",
@@ -1334,6 +1433,9 @@
       "labelset": "subclass",
       "cell_label": "027 CA1-ProS_Glut",
       "cell_set_accession": "CS20251031_SUBC_0027",
+      "cell_ontology_term_id": "CL:4023060",
+      "cell_ontology_term": "hippocampal CA1-3 neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '016 CA1-ProS Glut' (CS20230722_SUBC_016): 98.2% of that v1 subclass's cells (among 30,575 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "137",
@@ -1374,6 +1476,9 @@
       "labelset": "subclass",
       "cell_label": "028 CA2-FC-IG_Glut",
       "cell_set_accession": "CS20251031_SUBC_0028",
+      "cell_ontology_term_id": "CL:4023060",
+      "cell_ontology_term": "hippocampal CA1-3 neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '025 CA2-FC-IG Glut' (CS20230722_SUBC_025): 99.8% of that v1 subclass's cells (among 630 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "141",
@@ -1414,6 +1519,9 @@
       "labelset": "subclass",
       "cell_label": "029 CA3_Glut",
       "cell_set_accession": "CS20251031_SUBC_0029",
+      "cell_ontology_term_id": "CL:4023060",
+      "cell_ontology_term": "hippocampal CA1-3 neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '017 CA3 Glut' (CS20230722_SUBC_017): 92.0% of that v1 subclass's cells (among 5,079 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0001",
       "author_annotation_fields": {
         "_id": "145",
@@ -1534,6 +1642,9 @@
       "labelset": "subclass",
       "cell_label": "032 L6b-EPd_Glut",
       "cell_set_accession": "CS20251031_SUBC_0032",
+      "cell_ontology_term_id": "CL:4023038",
+      "cell_ontology_term": "L6b glutamatergic cortical neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '027 L6b EPd Glut' (CS20230722_SUBC_027): 91.0% of that v1 subclass's cells (among 3,991 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0002",
       "author_annotation_fields": {
         "_id": "157",
@@ -1574,6 +1685,9 @@
       "labelset": "subclass",
       "cell_label": "033 L6b/CT-ENT_Glut",
       "cell_set_accession": "CS20251031_SUBC_0033",
+      "cell_ontology_term_id": "CL:4023038",
+      "cell_ontology_term": "L6b glutamatergic cortical neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '028 L6b/CT ENT Glut' (CS20230722_SUBC_028): 95.8% of that v1 subclass's cells (among 26,277 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0002",
       "author_annotation_fields": {
         "_id": "161",
@@ -1604,6 +1718,9 @@
       "labelset": "class",
       "cell_label": "034 CB-DCO GABA",
       "cell_set_accession": "CS20251031_CLAS_0034",
+      "cell_ontology_term_id": "CL:1001611",
+      "cell_ontology_term": "cerebellar neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '28 CB GABA' (CS20230722_CLAS_28): 100.0% of that v1 class's cells (among 50,482 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0008",
       "author_annotation_fields": {
         "_id": "164",
@@ -1644,6 +1761,9 @@
       "labelset": "class",
       "cell_label": "035 CB-CN Glut",
       "cell_set_accession": "CS20251031_CLAS_0035",
+      "cell_ontology_term_id": "CL:2000028",
+      "cell_ontology_term": "cerebellar glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '29 CB Glut' (CS20230722_CLAS_29): 100.0% of that v1 class's cells (among 140,421 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0007",
       "author_annotation_fields": {
         "_id": "168",
@@ -1654,6 +1774,9 @@
       "labelset": "subclass",
       "cell_label": "035 L6-CT-CTX_Glut",
       "cell_set_accession": "CS20251031_SUBC_0035",
+      "cell_ontology_term_id": "CL:4023038",
+      "cell_ontology_term": "L6b glutamatergic cortical neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '030 L6 CT CTX Glut' (CS20230722_SUBC_030): 97.7% of that v1 subclass's cells (among 189,514 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0002",
       "author_annotation_fields": {
         "_id": "169",
@@ -1684,6 +1807,9 @@
       "labelset": "class",
       "cell_label": "036 Pineal Glut",
       "cell_set_accession": "CS20251031_CLAS_0036",
+      "cell_ontology_term_id": "CL:0000652",
+      "cell_ontology_term": "pinealocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '25 Pineal Glut' (CS20230722_CLAS_25): 99.6% of that v1 class's cells (among 497 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0009",
       "author_annotation_fields": {
         "_id": "172",
@@ -1734,6 +1860,9 @@
       "labelset": "subclass",
       "cell_label": "037 L5-NP-CTX_Glut",
       "cell_set_accession": "CS20251031_SUBC_0037",
+      "cell_ontology_term_id": "CL:4030067",
+      "cell_ontology_term": "L5/6 near-projecting glutamatergic neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '032 L5 NP CTX Glut' (CS20230722_SUBC_032): 97.9% of that v1 subclass's cells (among 41,608 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0002",
       "author_annotation_fields": {
         "_id": "177",
@@ -1844,6 +1973,9 @@
       "labelset": "class",
       "cell_label": "040 OEC",
       "cell_set_accession": "CS20251031_CLAS_0040",
+      "cell_ontology_term_id": "CL:0011028",
+      "cell_ontology_term": "olfactory ensheathing cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '32 OEC' (CS20230722_CLAS_32): 99.9% of that v1 class's cells (among 1,011 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0009",
       "author_annotation_fields": {
         "_id": "188",
@@ -1924,6 +2056,9 @@
       "labelset": "class",
       "cell_label": "042 Immune",
       "cell_set_accession": "CS20251031_CLAS_0042",
+      "cell_ontology_term_id": "CL:0000738",
+      "cell_ontology_term": "leukocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) class '34 Immune' (CS20230722_CLAS_34): 100.0% of that v1 class's cells (among 92,296 shared with v2) fall in this v2 class.",
       "parent_cell_set_accession": "CS20251031_NEIGH_0009",
       "author_annotation_fields": {
         "_id": "196",
@@ -1934,6 +2069,9 @@
       "labelset": "subclass",
       "cell_label": "042 HPF_CR_Glut",
       "cell_set_accession": "CS20251031_SUBC_0042",
+      "cell_ontology_term_id": "CL:0000695",
+      "cell_ontology_term": "Cajal-Retzius cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '036 HPF CR Glut' (CS20230722_SUBC_036): 99.8% of that v1 subclass's cells (among 2,989 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0003",
       "author_annotation_fields": {
         "_id": "197",
@@ -1974,6 +2112,9 @@
       "labelset": "subclass",
       "cell_label": "043 DG_Glut",
       "cell_set_accession": "CS20251031_SUBC_0043",
+      "cell_ontology_term_id": "CL:2000089",
+      "cell_ontology_term": "dentate gyrus granule cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '037 DG Glut' (CS20230722_SUBC_037): 99.9% of that v1 subclass's cells (among 79,880 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0004",
       "author_annotation_fields": {
         "_id": "201",
@@ -2274,6 +2415,9 @@
       "labelset": "subclass",
       "cell_label": "053 OB-STR-CTX_Mex3a_Gaba-IMN",
       "cell_set_accession": "CS20251031_SUBC_0053",
+      "cell_ontology_term_id": "CL:4042028",
+      "cell_ontology_term": "immature neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '045 OB-STR-CTX Inh IMN' (CS20230722_SUBC_045): 96.8% of that v1 subclass's cells (among 10,617 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0005",
       "author_annotation_fields": {
         "_id": "231",
@@ -2304,6 +2448,9 @@
       "labelset": "subclass",
       "cell_label": "054 Vip_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0054",
+      "cell_ontology_term_id": "CL:4023016",
+      "cell_ontology_term": "vip GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '046 Vip Gaba' (CS20230722_SUBC_046): 97.1% of that v1 subclass's cells (among 60,364 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0006",
       "author_annotation_fields": {
         "_id": "234",
@@ -2334,6 +2481,9 @@
       "labelset": "subclass",
       "cell_label": "055 Sncg_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0055",
+      "cell_ontology_term_id": "CL:4023015",
+      "cell_ontology_term": "sncg GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '047 Sncg Gaba' (CS20230722_SUBC_047): 85.8% of that v1 subclass's cells (among 17,907 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0006",
       "author_annotation_fields": {
         "_id": "237",
@@ -2394,6 +2544,9 @@
       "labelset": "subclass",
       "cell_label": "057 Lamp5_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0057",
+      "cell_ontology_term_id": "CL:4023011",
+      "cell_ontology_term": "lamp5 GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '049 Lamp5 Gaba' (CS20230722_SUBC_049): 97.9% of that v1 subclass's cells (among 51,462 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0006",
       "author_annotation_fields": {
         "_id": "243",
@@ -2424,6 +2577,9 @@
       "labelset": "subclass",
       "cell_label": "058 Lamp5-Lhx6_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0058",
+      "cell_ontology_term_id": "CL:4042013",
+      "cell_ontology_term": "Lamp5 Lhx6 neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '050 Lamp5 Lhx6 Gaba' (CS20230722_SUBC_050): 94.7% of that v1 subclass's cells (among 8,182 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0007",
       "author_annotation_fields": {
         "_id": "246",
@@ -2454,6 +2610,9 @@
       "labelset": "subclass",
       "cell_label": "059 Pvalb-chandelier_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0059",
+      "cell_ontology_term_id": "CL:4023036",
+      "cell_ontology_term": "chandelier pvalb GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '051 Pvalb chandelier Gaba' (CS20230722_SUBC_051): 96.5% of that v1 subclass's cells (among 3,307 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0007",
       "author_annotation_fields": {
         "_id": "249",
@@ -2484,6 +2643,9 @@
       "labelset": "subclass",
       "cell_label": "060 Pvalb_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0060",
+      "cell_ontology_term_id": "CL:4023018",
+      "cell_ontology_term": "pvalb GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '052 Pvalb Gaba' (CS20230722_SUBC_052): 96.6% of that v1 subclass's cells (among 38,740 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0007",
       "author_annotation_fields": {
         "_id": "252",
@@ -2514,6 +2676,9 @@
       "labelset": "subclass",
       "cell_label": "061 Sst_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0061",
+      "cell_ontology_term_id": "CL:4023017",
+      "cell_ontology_term": "sst GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '053 Sst Gaba' (CS20230722_SUBC_053): 95.9% of that v1 subclass's cells (among 62,264 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0007",
       "author_annotation_fields": {
         "_id": "255",
@@ -2544,6 +2709,9 @@
       "labelset": "subclass",
       "cell_label": "062 Sst:Chodl_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0062",
+      "cell_ontology_term_id": "CL:4023121",
+      "cell_ontology_term": "sst chodl GABAergic interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '056 Sst Chodl Gaba' (CS20230722_SUBC_056): 95.2% of that v1 subclass's cells (among 5,356 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0008",
       "author_annotation_fields": {
         "_id": "258",
@@ -2874,6 +3042,9 @@
       "labelset": "subclass",
       "cell_label": "073 STR_D2_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0073",
+      "cell_ontology_term_id": "CL:4023029",
+      "cell_ontology_term": "indirect pathway medium spiny neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '062 STR D2 Gaba' (CS20230722_SUBC_062): 96.6% of that v1 subclass's cells (among 35,986 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0009",
       "author_annotation_fields": {
         "_id": "291",
@@ -2904,6 +3075,9 @@
       "labelset": "subclass",
       "cell_label": "074 STR_D1_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0074",
+      "cell_ontology_term_id": "CL:4023026",
+      "cell_ontology_term": "direct pathway medium spiny neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '061 STR D1 Gaba' (CS20230722_SUBC_061): 97.8% of that v1 subclass's cells (among 35,382 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0009",
       "author_annotation_fields": {
         "_id": "294",
@@ -2934,6 +3108,9 @@
       "labelset": "subclass",
       "cell_label": "075 OT_D3:Folh1_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0075",
+      "cell_ontology_term_id": "CL:4030053",
+      "cell_ontology_term": "Islands of Calleja granule cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '060 OT D3 Folh1 Gaba' (CS20230722_SUBC_060): 98.4% of that v1 subclass's cells (among 12,325 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0009",
       "author_annotation_fields": {
         "_id": "297",
@@ -2994,6 +3171,9 @@
       "labelset": "subclass",
       "cell_label": "077 STR_D1:Sema5a_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0077",
+      "cell_ontology_term_id": "CL:4023026",
+      "cell_ontology_term": "direct pathway medium spiny neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '063 STR D1 Sema5a Gaba' (CS20230722_SUBC_063): 89.2% of that v1 subclass's cells (among 7,357 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0009",
       "author_annotation_fields": {
         "_id": "303",
@@ -3774,6 +3954,9 @@
       "labelset": "subclass",
       "cell_label": "103 SCH_Six6:Cdc14a_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0103",
+      "cell_ontology_term_id": "CL:4072019",
+      "cell_ontology_term": "SCN pacemaker neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '094 SCH Six6 Cdc14a Gaba' (CS20230722_SUBC_094): 96.9% of that v1 subclass's cells (among 4,212 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0012",
       "author_annotation_fields": {
         "_id": "381",
@@ -8644,6 +8827,9 @@
       "labelset": "supertype",
       "cell_label": "0265 PAL-STR_Lhx8_Gaba-Chol 1",
       "cell_set_accession": "CS20251031_SUPT_0265",
+      "cell_ontology_term_id": "CL:0008061",
+      "cell_ontology_term": "GABA-Chol neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) supertype '0259 PAL-STR Gaba-Chol_1' (CS20230722_SUPT_0259): 96.9% of that v1 supertype's cells (among 454 shared with v2) fall in this v2 supertype.",
       "parent_cell_set_accession": "CS20251031_SUBC_0066",
       "author_annotation_fields": {
         "_id": "868",
@@ -12144,6 +12330,9 @@
       "labelset": "subclass",
       "cell_label": "382 CB_PLI_Gly-Gaba",
       "cell_set_accession": "CS20251031_SUBC_0382",
+      "cell_ontology_term_id": "CL:4072102",
+      "cell_ontology_term": "Purkinje layer interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '309 CB PLI Gly-Gaba' (CS20230722_SUBC_309): 94.0% of that v1 subclass's cells (among 4,400 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0034",
       "author_annotation_fields": {
         "_id": "1218",
@@ -12174,6 +12363,9 @@
       "labelset": "subclass",
       "cell_label": "383 CBX_MLI:Cdh22_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0383",
+      "cell_ontology_term_id": "CL:4042035",
+      "cell_ontology_term": "molecular layer interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '312 CBX MLI Cdh22 Gaba' (CS20230722_SUBC_312): 98.9% of that v1 subclass's cells (among 13,010 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0034",
       "author_annotation_fields": {
         "_id": "1221",
@@ -12204,6 +12396,9 @@
       "labelset": "subclass",
       "cell_label": "384 CBX_MLI:Megf11_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0384",
+      "cell_ontology_term_id": "CL:4042035",
+      "cell_ontology_term": "molecular layer interneuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '311 CBX MLI Megf11 Gaba' (CS20230722_SUBC_311): 98.6% of that v1 subclass's cells (among 31,421 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0034",
       "author_annotation_fields": {
         "_id": "1224",
@@ -12234,6 +12429,9 @@
       "labelset": "subclass",
       "cell_label": "385 CBX_Golgi_Gly-Gaba",
       "cell_set_accession": "CS20251031_SUBC_0385",
+      "cell_ontology_term_id": "CL:0000119",
+      "cell_ontology_term": "cerebellar Golgi cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '310 CBX Golgi Gly-Gaba' (CS20230722_SUBC_310): 84.5% of that v1 subclass's cells (among 290 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0034",
       "author_annotation_fields": {
         "_id": "1227",
@@ -12294,6 +12492,9 @@
       "labelset": "subclass",
       "cell_label": "387 CB_Granule_Glut",
       "cell_set_accession": "CS20251031_SUBC_0387",
+      "cell_ontology_term_id": "CL:0001031",
+      "cell_ontology_term": "cerebellar granule cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '314 CB Granule Glut' (CS20230722_SUBC_314): 99.9% of that v1 subclass's cells (among 133,338 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0035",
       "author_annotation_fields": {
         "_id": "1233",
@@ -12324,6 +12525,9 @@
       "labelset": "subclass",
       "cell_label": "388 DCO_UBC_Glut",
       "cell_set_accession": "CS20251031_SUBC_0388",
+      "cell_ontology_term_id": "CL:4023161",
+      "cell_ontology_term": "unipolar brush cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '315 DCO UBC Glut' (CS20230722_SUBC_315): 98.8% of that v1 subclass's cells (among 7,083 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0035",
       "author_annotation_fields": {
         "_id": "1236",
@@ -12384,6 +12588,9 @@
       "labelset": "subclass",
       "cell_label": "390 Bergmann_NN",
       "cell_set_accession": "CS20251031_SUBC_0390",
+      "cell_ontology_term_id": "CL:0000644",
+      "cell_ontology_term": "Bergmann glial cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '316 Bergmann NN' (CS20230722_SUBC_316): 99.2% of that v1 subclass's cells (among 3,319 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1242",
@@ -12414,6 +12621,9 @@
       "labelset": "subclass",
       "cell_label": "391 Astro-CB_NN",
       "cell_set_accession": "CS20251031_SUBC_0391",
+      "cell_ontology_term_id": "CL:0002603",
+      "cell_ontology_term": "astrocyte of the cerebellum",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '317 Astro-CB NN' (CS20230722_SUBC_317): 99.8% of that v1 subclass's cells (among 1,707 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1245",
@@ -12444,6 +12654,9 @@
       "labelset": "subclass",
       "cell_label": "392 Astro-NT_NN",
       "cell_set_accession": "CS20251031_SUBC_0392",
+      "cell_ontology_term_id": "CL:0000127",
+      "cell_ontology_term": "astrocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '318 Astro-NT NN' (CS20230722_SUBC_318): 93.1% of that v1 subclass's cells (among 139,350 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1248",
@@ -12474,6 +12687,9 @@
       "labelset": "subclass",
       "cell_label": "393 Astro-TE_NN",
       "cell_set_accession": "CS20251031_SUBC_0393",
+      "cell_ontology_term_id": "CL:0000127",
+      "cell_ontology_term": "astrocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '319 Astro-TE NN' (CS20230722_SUBC_319): 99.3% of that v1 subclass's cells (among 151,565 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1251",
@@ -12504,6 +12720,9 @@
       "labelset": "subclass",
       "cell_label": "394 Astro-OLF_NN",
       "cell_set_accession": "CS20251031_SUBC_0394",
+      "cell_ontology_term_id": "CL:0000127",
+      "cell_ontology_term": "astrocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '320 Astro-OLF NN' (CS20230722_SUBC_320): 93.6% of that v1 subclass's cells (among 2,404 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1254",
@@ -12564,6 +12783,9 @@
       "labelset": "subclass",
       "cell_label": "396 Tanycyte_NN",
       "cell_set_accession": "CS20251031_SUBC_0396",
+      "cell_ontology_term_id": "CL:0002085",
+      "cell_ontology_term": "tanycyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '322 Tanycyte NN' (CS20230722_SUBC_322): 98.9% of that v1 subclass's cells (among 1,064 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1260",
@@ -12594,6 +12816,9 @@
       "labelset": "subclass",
       "cell_label": "397 Ependymal_NN",
       "cell_set_accession": "CS20251031_SUBC_0397",
+      "cell_ontology_term_id": "CL:0000065",
+      "cell_ontology_term": "ependymal cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '323 Ependymal NN' (CS20230722_SUBC_323): 97.9% of that v1 subclass's cells (among 3,194 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1263",
@@ -12624,6 +12849,9 @@
       "labelset": "subclass",
       "cell_label": "398 Hypendymal_NN",
       "cell_set_accession": "CS20251031_SUBC_0398",
+      "cell_ontology_term_id": "CL:4023181",
+      "cell_ontology_term": "hypendymal cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '324 Hypendymal NN' (CS20230722_SUBC_324): 97.8% of that v1 subclass's cells (among 139 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0037",
       "author_annotation_fields": {
         "_id": "1266",
@@ -12654,6 +12882,9 @@
       "labelset": "subclass",
       "cell_label": "399 CHOR_NN",
       "cell_set_accession": "CS20251031_SUBC_0399",
+      "cell_ontology_term_id": "CL:0000706",
+      "cell_ontology_term": "choroid plexus epithelial cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '325 CHOR NN' (CS20230722_SUBC_325): 97.0% of that v1 subclass's cells (among 473 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0038",
       "author_annotation_fields": {
         "_id": "1269",
@@ -12684,6 +12915,9 @@
       "labelset": "subclass",
       "cell_label": "400 OPC_NN",
       "cell_set_accession": "CS20251031_SUBC_0400",
+      "cell_ontology_term_id": "CL:0002453",
+      "cell_ontology_term": "oligodendrocyte precursor cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '326 OPC NN' (CS20230722_SUBC_326): 99.1% of that v1 subclass's cells (among 121,539 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0039",
       "author_annotation_fields": {
         "_id": "1272",
@@ -12714,6 +12948,9 @@
       "labelset": "subclass",
       "cell_label": "401 Oligo_NN",
       "cell_set_accession": "CS20251031_SUBC_0401",
+      "cell_ontology_term_id": "CL:0000128",
+      "cell_ontology_term": "oligodendrocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '327 Oligo NN' (CS20230722_SUBC_327): 100.0% of that v1 subclass's cells (among 407,756 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0039",
       "author_annotation_fields": {
         "_id": "1275",
@@ -12744,6 +12981,9 @@
       "labelset": "subclass",
       "cell_label": "402 OEC_NN",
       "cell_set_accession": "CS20251031_SUBC_0402",
+      "cell_ontology_term_id": "CL:0011028",
+      "cell_ontology_term": "olfactory ensheathing cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '328 OEC NN' (CS20230722_SUBC_328): 99.9% of that v1 subclass's cells (among 1,011 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0040",
       "author_annotation_fields": {
         "_id": "1278",
@@ -12774,6 +13014,9 @@
       "labelset": "subclass",
       "cell_label": "403 ABC_NN",
       "cell_set_accession": "CS20251031_SUBC_0403",
+      "cell_ontology_term_id": "CL:4023097",
+      "cell_ontology_term": "arachnoid barrier cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '329 ABC NN' (CS20230722_SUBC_329): 99.2% of that v1 subclass's cells (among 826 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0041",
       "author_annotation_fields": {
         "_id": "1281",
@@ -12804,6 +13047,9 @@
       "labelset": "subclass",
       "cell_label": "404 VLMC_NN",
       "cell_set_accession": "CS20251031_SUBC_0404",
+      "cell_ontology_term_id": "CL:4023051",
+      "cell_ontology_term": "vascular leptomeningeal cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '330 VLMC NN' (CS20230722_SUBC_330): 99.6% of that v1 subclass's cells (among 8,768 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0041",
       "author_annotation_fields": {
         "_id": "1284",
@@ -12834,6 +13080,9 @@
       "labelset": "subclass",
       "cell_label": "405 Peri_NN",
       "cell_set_accession": "CS20251031_SUBC_0405",
+      "cell_ontology_term_id": "CL:2000043",
+      "cell_ontology_term": "brain pericyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '331 Peri NN' (CS20230722_SUBC_331): 99.5% of that v1 subclass's cells (among 23,770 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0041",
       "author_annotation_fields": {
         "_id": "1287",
@@ -12894,6 +13143,9 @@
       "labelset": "subclass",
       "cell_label": "407 Endo_NN",
       "cell_set_accession": "CS20251031_SUBC_0407",
+      "cell_ontology_term_id": "CL:0000115",
+      "cell_ontology_term": "endothelial cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '333 Endo NN' (CS20230722_SUBC_333): 99.9% of that v1 subclass's cells (among 82,452 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0041",
       "author_annotation_fields": {
         "_id": "1293",
@@ -12924,6 +13176,9 @@
       "labelset": "subclass",
       "cell_label": "408 Microglia_NN",
       "cell_set_accession": "CS20251031_SUBC_0408",
+      "cell_ontology_term_id": "CL:0000129",
+      "cell_ontology_term": "microglial cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '334 Microglia NN' (CS20230722_SUBC_334): 99.9% of that v1 subclass's cells (among 86,026 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0042",
       "author_annotation_fields": {
         "_id": "1296",
@@ -12954,6 +13209,9 @@
       "labelset": "subclass",
       "cell_label": "409 BAM_NN",
       "cell_set_accession": "CS20251031_SUBC_0409",
+      "cell_ontology_term_id": "CL:4042003",
+      "cell_ontology_term": "border associated macrophage",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '335 BAM NN' (CS20230722_SUBC_335): 99.6% of that v1 subclass's cells (among 5,573 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0042",
       "author_annotation_fields": {
         "_id": "1299",
@@ -12984,6 +13242,9 @@
       "labelset": "subclass",
       "cell_label": "410 DC_NN",
       "cell_set_accession": "CS20251031_SUBC_0410",
+      "cell_ontology_term_id": "CL:0000451",
+      "cell_ontology_term": "dendritic cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '337 DC NN' (CS20230722_SUBC_337): 96.4% of that v1 subclass's cells (among 277 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0042",
       "author_annotation_fields": {
         "_id": "1302",
@@ -13044,6 +13305,9 @@
       "labelset": "subclass",
       "cell_label": "412 Lymphoid_NN",
       "cell_set_accession": "CS20251031_SUBC_0412",
+      "cell_ontology_term_id": "CL:0000542",
+      "cell_ontology_term": "lymphocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '338 Lymphoid NN' (CS20230722_SUBC_338): 97.0% of that v1 subclass's cells (among 394 shared with v2) fall in this v2 subclass.",
       "parent_cell_set_accession": "CS20251031_CLAS_0042",
       "author_annotation_fields": {
         "_id": "1308",
@@ -16314,6 +16578,9 @@
       "labelset": "supertype",
       "cell_label": "0574 GPi_Tbr1:Cngb3_Gaba-Glut 1",
       "cell_set_accession": "CS20251031_SUPT_0574",
+      "cell_ontology_term_id": "CL:0020004",
+      "cell_ontology_term": "internal globus pallidus shell projection neuron",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) supertype '0504 GPi Tbr1 Cngb3 Gaba-Glut_1' (CS20230722_SUPT_0504): 98.4% of that v1 supertype's cells (among 450 shared with v2) fall in this v2 supertype.",
       "parent_cell_set_accession": "CS20251031_SUBC_0145",
       "author_annotation_fields": {
         "_id": "1635",
@@ -30534,6 +30801,9 @@
       "labelset": "supertype",
       "cell_label": "1285 CB_PLI_Gly-Gaba 2",
       "cell_set_accession": "CS20251031_SUPT_1285",
+      "cell_ontology_term_id": "CL:0011006",
+      "cell_ontology_term": "Lugaro cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) supertype '1145 CB PLI Gly-Gaba_2' (CS20230722_SUPT_1145): 95.5% of that v1 supertype's cells (among 244 shared with v2) fall in this v2 supertype.",
       "parent_cell_set_accession": "CS20251031_SUBC_0382",
       "author_annotation_fields": {
         "_id": "3057",
@@ -31714,6 +31984,9 @@
       "labelset": "supertype",
       "cell_label": "1344 Oligo_NN COP",
       "cell_set_accession": "CS20251031_SUPT_1344",
+      "cell_ontology_term_id": "CL:4023059",
+      "cell_ontology_term": "committed oligodendrocyte precursor",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) supertype '1181 COP NN_1' (CS20230722_SUPT_1181): 99.3% of that v1 supertype's cells (among 15,532 shared with v2) fall in this v2 supertype.",
       "parent_cell_set_accession": "CS20251031_SUBC_0401",
       "author_annotation_fields": {
         "_id": "3175",
@@ -31754,6 +32027,9 @@
       "labelset": "supertype",
       "cell_label": "1346 Oligo_NN MOL",
       "cell_set_accession": "CS20251031_SUPT_1346",
+      "cell_ontology_term_id": "CL:4072003",
+      "cell_ontology_term": "mature myelinating oligodendrocyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) supertype '1184 MOL NN_4' (CS20230722_SUPT_1184): 99.9% of that v1 supertype's cells (among 381,791 shared with v2) fall in this v2 supertype.",
       "parent_cell_set_accession": "CS20251031_SUBC_0401",
       "author_annotation_fields": {
         "_id": "3179",
@@ -84414,6 +84690,9 @@
       "labelset": "cluster",
       "cell_label": "6571 Tanycyte_NN 3",
       "cell_set_accession": "CS20251031_CLUS_6571",
+      "cell_ontology_term_id": "CL:4042018",
+      "cell_ontology_term": "alpha2-tanycyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) cluster '5247 Tanycyte NN_2' (CS20230722_CLUS_5247): 91.5% of that v1 cluster's cells (among 329 shared with v2) fall in this v2 cluster.",
       "parent_cell_set_accession": "CS20251031_SUPT_1331",
       "author_annotation_fields": {
         "_id": "8445",
@@ -84424,6 +84703,9 @@
       "labelset": "cluster",
       "cell_label": "6572 Tanycyte_NN 3",
       "cell_set_accession": "CS20251031_CLUS_6572",
+      "cell_ontology_term_id": "CL:4042017",
+      "cell_ontology_term": "alpha1-tanycyte",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) cluster '5245 Tanycyte NN_2' (CS20230722_CLUS_5245): 89.7% of that v1 cluster's cells (among 195 shared with v2) fall in this v2 cluster.",
       "parent_cell_set_accession": "CS20251031_SUPT_1331",
       "author_annotation_fields": {
         "_id": "8446",
