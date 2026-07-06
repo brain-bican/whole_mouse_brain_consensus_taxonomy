@@ -1,0 +1,10 @@
+id: CCN20251031
+title: Whole Mouse Brain Consensus taxonomy
+description: Consensus taxonomy of the whole adult mouse brain (AIT 33.0, 20251030_BICCN-Adult_Mouse_WholeBrain_consensus).
+github_org: brain-bican
+repo: whole_mouse_brain_consensus_taxonomy
+author: https://orcid.org/0000-0002-9361-5607
+accession_id_prefix: CS20251031
+citation: 'https://brain-map.org/our-research/cell-type-taxonomies/whole-mouse-brain-consensus'
+creators:
+  - https://orcid.org/0000-0002-9361-5607

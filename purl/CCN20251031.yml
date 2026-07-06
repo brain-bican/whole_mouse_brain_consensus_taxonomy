@@ -1,0 +1,29 @@
+# PURL configuration for https://purl.brain-bican.org/taxonomy/CCN20251031
+idspace: CCN20251031
+base_url: /taxonomy/CCN20251031
+
+products:
+- CCN20251031.json: https://raw.githubusercontent.com/brain-bican/whole_mouse_brain_consensus_taxonomy/main/CCN20251031.json
+
+base_redirect: https://brain-bican.github.io/whole_mouse_brain_consensus_taxonomy
+
+entries:
+
+# https://purl.brain-bican.org/taxonomy/CCN20251031/CCN20251031.json
+- exact: /CCN20251031.json
+  replacement: https://raw.githubusercontent.com/brain-bican/whole_mouse_brain_consensus_taxonomy/main/CCN20251031.json
+
+# https://purl.brain-bican.org/taxonomy/CCN20251031/releases/2023-09-24/CCN20251031.json
+- prefix: /releases/
+  replacement: https://raw.githubusercontent.com/brain-bican/whole_mouse_brain_consensus_taxonomy/v
+  tests:
+    - from: /releases/2023-09-24/
+      to: https://raw.githubusercontent.com/brain-bican/whole_mouse_brain_consensus_taxonomy/v2023-09-24/
+
+# This config should be the last item since it will catch all remaining paths
+# https://purl.brain-bican.org/taxonomy/CCN20251031/accession_id
+- regex: ^/taxonomy/CCN20251031/(.*)$
+  replacement: https://brain-bican.github.io/whole_mouse_brain_consensus_taxonomy/cell_sets/$1
+  tests:
+  - from: /CCN20251031/CCN20251031_1
+    to: https://brain-bican.github.io/whole_mouse_brain_consensus_taxonomy/cell_sets/CCN20251031_1
