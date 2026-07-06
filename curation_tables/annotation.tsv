@@ -1228,7 +1228,7 @@ CS20251031_CLUS_0384	0384 L5-ET-CTX_Glut 4		CS20251031_SUPT_0090	0090 L5-ET-CTX_
 CS20251031_SUBC_0385	385 CBX_Golgi_Gly-Gaba		CS20251031_CLAS_0034	034 CB-DCO GABA	subclass	CL:0000119	cerebellar Golgi cell	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '310 CBX Golgi Gly-Gaba' (CS20230722_SUBC_310): 84.5% of that v1 subclass's cells (among 290 shared with v2) fall in this v2 subclass.			
 CS20251031_SUPT_0385	0385 MEA-BST_Lhx6:Nr2e1:Tox3_Gaba 2		CS20251031_SUBC_0091	091 MEA-BST_Lhx6:Nr2e1:Tox3_Gaba	supertype						
 CS20251031_CLUS_0385	0385 L5-ET-CTX_Glut 4		CS20251031_SUPT_0090	0090 L5-ET-CTX_Glut 4	cluster						
-CS20251031_SUBC_0386	386 CBX_Purkinje_Gaba		CS20251031_CLAS_0034	034 CB-DCO GABA	subclass						
+CS20251031_SUBC_0386	386 CBX_Purkinje_Gaba		CS20251031_CLAS_0034	034 CB-DCO GABA	subclass	CL:0000121	Purkinje cell	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '313 CBX Purkinje Gaba' (CS20230722_SUBC_313): 100.0% of that v1 subclass's shared cells fall in this v2 subclass. Note: only 16 of the 380 v1 Purkinje cells are shared with v2 — v1 (single-cell RNA-seq) heavily under-captures these large, fragile neurons, which v2 rebuilds predominantly from single-nucleus data (9,225 cells); the transfer rests on those 16 shared cells, all of which map here.			
 CS20251031_SUPT_0386	0386 MEA-BST_Lhx6:Nr2e1:Tox3_Gaba 3		CS20251031_SUBC_0091	091 MEA-BST_Lhx6:Nr2e1:Tox3_Gaba	supertype						
 CS20251031_CLUS_0386	0386 L5-ET-CTX_Glut 5		CS20251031_SUPT_0091	0091 L5-ET-CTX_Glut 5	cluster						
 CS20251031_SUBC_0387	387 CB_Granule_Glut		CS20251031_CLAS_0035	035 CB-CN Glut	subclass	CL:0001031	cerebellar granule cell	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '314 CB Granule Glut' (CS20230722_SUBC_314): 99.9% of that v1 subclass's cells (among 133,338 shared with v2) fall in this v2 subclass.			
@@ -8436,7 +8436,7 @@ CS20251031_CLUS_6560	6560 Astroependymal_NN 3		CS20251031_SUPT_1326	1326 Astroep
 CS20251031_CLUS_6561	6561 Astroependymal_NN 4		CS20251031_SUPT_1327	1327 Astroependymal_NN 4	cluster						
 CS20251031_CLUS_6562	6562 Astroependymal_NN 4		CS20251031_SUPT_1327	1327 Astroependymal_NN 4	cluster						
 CS20251031_CLUS_6563	6563 Astroependymal_NN 5		CS20251031_SUPT_1328	1328 Astroependymal_NN 5	cluster						
-CS20251031_CLUS_6564	6564 Tanycyte_NN 1		CS20251031_SUPT_1329	1329 Tanycyte_NN 1	cluster						
+CS20251031_CLUS_6564	6564 Tanycyte_NN 1		CS20251031_SUPT_1329	1329 Tanycyte_NN 1	cluster	CL:0008042	tanycyte of subfornical organ	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) cluster '5243 Tanycyte NN_1' (CS20230722_CLUS_5243): 96.9% of that v1 cluster's cells (all 97 of its v1 cells are shared with v2) fall in this v2 cluster. The small cell count reflects a genuinely small v1 population, not cell loss.			
 CS20251031_CLUS_6565	6565 Tanycyte_NN 2		CS20251031_SUPT_1330	1330 Tanycyte_NN 2	cluster						
 CS20251031_CLUS_6566	6566 Tanycyte_NN 2		CS20251031_SUPT_1330	1330 Tanycyte_NN 2	cluster						
 CS20251031_CLUS_6567	6567 Tanycyte_NN 2		CS20251031_SUPT_1330	1330 Tanycyte_NN 2	cluster						

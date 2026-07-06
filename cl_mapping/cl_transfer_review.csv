@@ -7,7 +7,6 @@ CS20230722_CLAS_26,26 P GABA,class,CL:0000540,neuron,19428,CS20251031_CLAS_0031,
 CS20230722_CLAS_27,27 MY GABA,class,CL:0000540,neuron,32621,CS20251031_CLAS_0032,032 MY-P sen GABA,0.7788,below_80pct_same_level,neurotransmitter,0.7927,GABA-Glyc
 CS20230722_CLUS_1731,1731 ZI Pax6 Gaba_3,cluster,CL:0020003,internal globus pallidus core projecting neuron,35,CS20251031_CLUS_1952,1952 ZI_Pax6:Pou6f2:Dlk1_Gaba 7,0.6857,below_80pct_same_level,neurotransmitter,0.9429,GABA
 CS20230722_CLUS_5178,5178 CB PLI Gly-Gaba_1,cluster,CL:4042030,candelabrum cell,3023,CS20251031_CLUS_6454,6454 CB_PLI_Gly-Gaba 1,0.7099,below_80pct_same_level,class,1.0,034 CB-DCO GABA
-CS20230722_CLUS_5243,5243 Tanycyte NN_1,cluster,CL:0008042,tanycyte of subfornical organ,97,CS20251031_CLUS_6564,6564 Tanycyte_NN 1,0.9691,low_support(<100 shared cells),class,1.0,037 Astro-Epen
 CS20230722_CLUS_5246,5246 Tanycyte NN_2,cluster,CL:4042017,alpha1-tanycyte,93,CS20251031_CLUS_6570,6570 Tanycyte_NN 3,0.5914,below_80pct_same_level,class,1.0,037 Astro-Epen
 CS20230722_CLUS_5249,5249 Tanycyte NN_2,cluster,CL:4042019,beta1-tanycyte,235,CS20251031_CLUS_6575,6575 Tanycyte_NN 4,0.6213,below_80pct_same_level,neurotransmitter,1.0,NN
 CS20230722_CLUS_5250,5250 Tanycyte NN_3,cluster,CL:4042020,beta2-tanycyte,41,CS20251031_CLUS_6582,6582 Tanycyte_NN 5,0.7317,below_80pct_same_level,neurotransmitter,1.0,NN
@@ -20,7 +19,6 @@ CS20230722_SUBC_005,005 L5 IT CTX Glut,subclass,CL:4030064,L5 intratelencephalic
 CS20230722_SUBC_019,019 L2/3 IT PPP Glut,subclass,CL:4030059,L2/3 intratelencephalic projecting glutamatergic neuron,28002,CS20251031_SUBC_0020,020 L2/3-IT-PPP-an_Glut,0.7213,below_80pct_same_level,class,0.9994,001 IT-ET Glut
 CS20230722_SUBC_029,029 L6b CTX Glut,subclass,CL:4023038,L6b glutamatergic cortical neuron,19371,CS20251031_SUBC_0034,034 L6b-CTX_Glut,0.7262,below_80pct_same_level,neurotransmitter,0.9999,Glut
 CS20230722_SUBC_038,038 DG-PIR Ex IMN,subclass,CL:4042028,immature neuron,1997,CS20251031_SUBC_0044,044 DG_Glut-IMN,0.6425,below_80pct_same_level,class,0.997,004 DG-IMN Glut
-CS20230722_SUBC_313,313 CBX Purkinje Gaba,subclass,CL:0000121,Purkinje cell,16,CS20251031_SUBC_0386,386 CBX_Purkinje_Gaba,1.0,low_support(<100 shared cells),class,1.0,034 CB-DCO GABA
 CS20230722_SUBC_332,332 SMC NN,subclass,CL:0000359,vascular associated smooth muscle cell,14227,CS20251031_SUBC_0406,406 SMC_NN,0.7969,below_80pct_same_level,class,1.0,041 Vascular
 CS20230722_SUBC_336,336 Monocytes NN,subclass,CL:0000576,monocyte,26,CS20251031_SUBC_0411,411 Neutrophils_NN,0.8846,low_support(<100 shared cells),class,1.0,042 Immune
 CS20230722_SUPT_1182,1182 NFOL NN_2,supertype,CL:4072001,newly formed oligodendrocyte,3119,CS20251031_SUPT_1347,1347 Oligo_NN NFOL,0.7413,below_80pct_same_level,class,0.9997,039 OPC-Oligo

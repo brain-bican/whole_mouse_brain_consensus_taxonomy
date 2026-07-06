@@ -12462,6 +12462,9 @@
       "labelset": "subclass",
       "cell_label": "386 CBX_Purkinje_Gaba",
       "cell_set_accession": "CS20251031_SUBC_0386",
+      "cell_ontology_term_id": "CL:0000121",
+      "cell_ontology_term": "Purkinje cell",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '313 CBX Purkinje Gaba' (CS20230722_SUBC_313): 100.0% of that v1 subclass's shared cells fall in this v2 subclass. Note: only 16 of the 380 v1 Purkinje cells are shared with v2 \u2014 v1 (single-cell RNA-seq) heavily under-captures these large, fragile neurons, which v2 rebuilds predominantly from single-nucleus data (9,225 cells); the transfer rests on those 16 shared cells, all of which map here.",
       "parent_cell_set_accession": "CS20251031_CLAS_0034",
       "author_annotation_fields": {
         "_id": "1230",
@@ -84620,6 +84623,9 @@
       "labelset": "cluster",
       "cell_label": "6564 Tanycyte_NN 1",
       "cell_set_accession": "CS20251031_CLUS_6564",
+      "cell_ontology_term_id": "CL:0008042",
+      "cell_ontology_term": "tanycyte of subfornical organ",
+      "rationale": "Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) cluster '5243 Tanycyte NN_1' (CS20230722_CLUS_5243): 96.9% of that v1 cluster's cells (all 97 of its v1 cells are shared with v2) fall in this v2 cluster. The small cell count reflects a genuinely small v1 population, not cell loss.",
       "parent_cell_set_accession": "CS20251031_SUPT_1329",
       "author_annotation_fields": {
         "_id": "8438",
