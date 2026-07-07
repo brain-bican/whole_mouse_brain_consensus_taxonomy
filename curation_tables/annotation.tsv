@@ -59,12 +59,12 @@ CS20251031_SUBC_0010	010 IT-AON-an_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	sub
 CS20251031_SUPT_0010	0010 L4/5-IT-CTX_Glut 3		CS20251031_SUBC_0003	003 L4/5-IT-CTX_Glut	supertype						
 CS20251031_CLUS_0010	0010 L2/3-IT-CTX_Glut 1		CS20251031_SUPT_0003	0003 L2/3-IT-CTX_Glut 1	cluster						
 CS20251031_NEUR_0011	GABA-Dopa				neurotransmitter						
-CS20251031_CLAS_0011	011 CNU-HYa GABA		CS20251031_NEIGH_0003	HY-EA-Glut-GABA	class						
+CS20251031_CLAS_0011	011 CNU-HYa GABA		CS20251031_NEIGH_0003	HY-EA-Glut-GABA	class	CL:0000540	neuron	Cell Ontology term 'neuron' (CL:0000540) carried over from Whole Mouse Brain taxonomy v1 (CCN20230722) class '11 CNU-HYa GABA' (CS20230722_CLAS_11); this v2 class is the best cell-overlap match (62% of the v1 class's shared cells). The generic 'neuron' term applies regardless of the sub-80% class-level split, as all cells of this v1 class are neurons.			
 CS20251031_SUBC_0011	011 L2-IT-PIR-ENTl_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	subclass	CL:4030059	L2/3 intratelencephalic projecting glutamatergic neuron	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '009 L2/3 IT PIR-ENTl Glut' (CS20230722_SUBC_009): 94.2% of that v1 subclass's cells (among 59,314 shared with v2) fall in this v2 subclass.			
 CS20251031_SUPT_0011	0011 L4/5-IT-CTX_Glut 4		CS20251031_SUBC_0003	003 L4/5-IT-CTX_Glut	supertype						
 CS20251031_CLUS_0011	0011 L2/3-IT-CTX_Glut 1		CS20251031_SUPT_0003	0003 L2/3-IT-CTX_Glut 1	cluster						
 CS20251031_NEUR_0012	Chol-Dopa				neurotransmitter						
-CS20251031_CLAS_0012	012 HY GABA		CS20251031_NEIGH_0003	HY-EA-Glut-GABA	class						
+CS20251031_CLAS_0012	012 HY GABA		CS20251031_NEIGH_0003	HY-EA-Glut-GABA	class	CL:0000540	neuron	Cell Ontology term 'neuron' (CL:0000540) carried over from Whole Mouse Brain taxonomy v1 (CCN20230722) class '12 HY GABA' (CS20230722_CLAS_12); this v2 class is the best cell-overlap match (61% of the v1 class's shared cells). The generic 'neuron' term applies regardless of the sub-80% class-level split, as all cells of this v1 class are neurons.			
 CS20251031_SUBC_0012	012 L2-IT-ENT-po_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	subclass	CL:4030060	L2 intratelencephalic projecting glutamatergic neuron	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '011 L2 IT ENT-po Glut' (CS20230722_SUBC_011): 87.3% of that v1 subclass's cells (among 3,642 shared with v2) fall in this v2 subclass.			
 CS20251031_SUPT_0012	0012 L4/5-IT-CTX_Glut 5		CS20251031_SUBC_0003	003 L4/5-IT-CTX_Glut	supertype						
 CS20251031_CLUS_0012	0012 L2/3-IT-CTX_Glut 1		CS20251031_SUPT_0003	0003 L2/3-IT-CTX_Glut 1	cluster						
@@ -77,7 +77,7 @@ CS20251031_CLAS_0014	014 CNU-HYa Glut		CS20251031_NEIGH_0003	HY-EA-Glut-GABA	cla
 CS20251031_SUBC_0014	014 L3-IT-ENT_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	subclass	CL:4030059	L2/3 intratelencephalic projecting glutamatergic neuron	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '008 L2/3 IT ENT Glut' (CS20230722_SUBC_008): 95.2% of that v1 subclass's cells (among 20,712 shared with v2) fall in this v2 subclass.			
 CS20251031_SUPT_0014	0014 L4/5-IT-CTX_Glut 7		CS20251031_SUBC_0003	003 L4/5-IT-CTX_Glut	supertype						
 CS20251031_CLUS_0014	0014 L2/3-IT-CTX_Glut 2		CS20251031_SUPT_0004	0004 L2/3-IT-CTX_Glut 2	cluster						
-CS20251031_CLAS_0015	015 HYp-MBav Glut		CS20251031_NEIGH_0004	MB-Glut-Dopa-Sero	class						
+CS20251031_CLAS_0015	015 HYp-MBav Glut		CS20251031_NEIGH_0004	MB-Glut-Dopa-Sero	class	CL:0000540	neuron	Cell Ontology term 'neuron' (CL:0000540) carried over from Whole Mouse Brain taxonomy v1 (CCN20230722) class '14 HY Glut' (CS20230722_CLAS_14); this v2 class is the best cell-overlap match (50% of the v1 class's shared cells). The generic 'neuron' term applies regardless of the sub-80% class-level split, as all cells of this v1 class are neurons.			
 CS20251031_SUBC_0015	015 ENTmv-HATA_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	subclass						
 CS20251031_SUPT_0015	0015 L5-IT-CTX_Glut 1		CS20251031_SUBC_0004	004 L5-IT-CTX_Glut	supertype						
 CS20251031_CLUS_0015	0015 L2/3-IT-CTX_Glut 2		CS20251031_SUPT_0004	0004 L2/3-IT-CTX_Glut 2	cluster						
@@ -121,7 +121,7 @@ CS20251031_SUBC_0023	023 L5-ET-CTX_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	sub
 CS20251031_SUPT_0023	0023 L6-IT-CTX_Glut 4		CS20251031_SUBC_0005	005 L6-IT-CTX_Glut	supertype						
 CS20251031_CLUS_0023	0023 L2/3-IT-CTX_Glut 3		CS20251031_SUPT_0005	0005 L2/3-IT-CTX_Glut 3	cluster						
 CS20251031_NEUR_0024	GABA-Glyc				neurotransmitter						
-CS20251031_CLAS_0024	024 P-MB Glut		CS20251031_NEIGH_0007	P-MY-CB-Glut	class						
+CS20251031_CLAS_0024	024 P-MB Glut		CS20251031_NEIGH_0007	P-MY-CB-Glut	class	CL:0000540	neuron	Cell Ontology term 'neuron' (CL:0000540) carried over from Whole Mouse Brain taxonomy v1 (CCN20230722) class '23 P Glut' (CS20230722_CLAS_23); this v2 class is the best cell-overlap match (69% of the v1 class's shared cells). The generic 'neuron' term applies regardless of the sub-80% class-level split, as all cells of this v1 class are neurons.			
 CS20251031_SUBC_0024	024 L5-ET-CTX_Chrna6_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	subclass						
 CS20251031_SUPT_0024	0024 L6-IT-CTX_Glut 5		CS20251031_SUBC_0005	005 L6-IT-CTX_Glut	supertype						
 CS20251031_CLUS_0024	0024 L2/3-IT-CTX_Glut 3		CS20251031_SUPT_0005	0005 L2/3-IT-CTX_Glut 3	cluster						
@@ -150,11 +150,11 @@ CS20251031_CLAS_0030	030 HB Calcb Chol		CS20251031_NEIGH_0007	P-MY-CB-Glut	class
 CS20251031_SUBC_0030	030 DG-po_Mossy_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	subclass						
 CS20251031_SUPT_0030	0030 L5/6-IT-TPE-ENT_Glut 3		CS20251031_SUBC_0006	006 L5/6-IT-TPE-ENT_Glut	supertype						
 CS20251031_CLUS_0030	0030 L2/3-IT-CTX_Glut 5		CS20251031_SUPT_0007	0007 L2/3-IT-CTX_Glut 5	cluster						
-CS20251031_CLAS_0031	031 P-MB GABA		CS20251031_NEIGH_0008	P-MY-CB-GABA	class						
+CS20251031_CLAS_0031	031 P-MB GABA		CS20251031_NEIGH_0008	P-MY-CB-GABA	class	CL:0000540	neuron	Cell Ontology term 'neuron' (CL:0000540) carried over from Whole Mouse Brain taxonomy v1 (CCN20230722) class '26 P GABA' (CS20230722_CLAS_26); this v2 class is the best cell-overlap match (47% of the v1 class's shared cells). The generic 'neuron' term applies regardless of the sub-80% class-level split, as all cells of this v1 class are neurons.			
 CS20251031_SUBC_0031	031 NLOT_Sim1_Glut		CS20251031_CLAS_0001	001 IT-ET Glut	subclass						
 CS20251031_SUPT_0031	0031 L5/6-IT-TPE-ENT_Glut 4		CS20251031_SUBC_0006	006 L5/6-IT-TPE-ENT_Glut	supertype						
 CS20251031_CLUS_0031	0031 L4/5-IT-CTX_Glut 1		CS20251031_SUPT_0008	0008 L4/5-IT-CTX_Glut 1	cluster						
-CS20251031_CLAS_0032	032 MY-P sen GABA		CS20251031_NEIGH_0008	P-MY-CB-GABA	class						
+CS20251031_CLAS_0032	032 MY-P sen GABA		CS20251031_NEIGH_0008	P-MY-CB-GABA	class	CL:0000540	neuron	Cell Ontology term 'neuron' (CL:0000540) carried over from Whole Mouse Brain taxonomy v1 (CCN20230722) class '27 MY GABA' (CS20230722_CLAS_27); this v2 class is the best cell-overlap match (78% of the v1 class's shared cells). The generic 'neuron' term applies regardless of the sub-80% class-level split, as all cells of this v1 class are neurons.			
 CS20251031_SUBC_0032	032 L6b-EPd_Glut		CS20251031_CLAS_0002	002 NP-CT-L6b Glut	subclass	CL:4023038	L6b glutamatergic cortical neuron	Cell Ontology term transferred from Whole Mouse Brain taxonomy v1 (CCN20230722) subclass '027 L6b EPd Glut' (CS20230722_SUBC_027): 91.0% of that v1 subclass's cells (among 3,991 shared with v2) fall in this v2 subclass.			
 CS20251031_SUPT_0032	0032 L5/6-IT-TPE-ENT_Glut 5		CS20251031_SUBC_0006	006 L5/6-IT-TPE-ENT_Glut	supertype						
 CS20251031_CLUS_0032	0032 L4/5-IT-CTX_Glut 1		CS20251031_SUPT_0008	0008 L4/5-IT-CTX_Glut 1	cluster						

@@ -1,10 +1,4 @@
 v1_acc,v1_label,level,CL,CL_term,shared_cells,v2_target,v2_target_name,same_level_frac,reason,best_level,best_frac,best_v2_name
-CS20230722_CLAS_11,11 CNU-HYa GABA,class,CL:0000540,neuron,77280,CS20251031_CLAS_0011,011 CNU-HYa GABA,0.6234,below_80pct_same_level,neurotransmitter,0.9979,GABA
-CS20230722_CLAS_12,12 HY GABA,class,CL:0000540,neuron,87858,CS20251031_CLAS_0012,012 HY GABA,0.61,below_80pct_same_level,neurotransmitter,0.9686,GABA
-CS20230722_CLAS_14,14 HY Glut,class,CL:0000540,neuron,65736,CS20251031_CLAS_0015,015 HYp-MBav Glut,0.499,below_80pct_same_level,neurotransmitter,0.9814,Glut
-CS20230722_CLAS_23,23 P Glut,class,CL:0000540,neuron,24851,CS20251031_CLAS_0024,024 P-MB Glut,0.6935,below_80pct_same_level,neurotransmitter,0.9914,Glut
-CS20230722_CLAS_26,26 P GABA,class,CL:0000540,neuron,19428,CS20251031_CLAS_0031,031 P-MB GABA,0.4681,below_80pct_same_level,neurotransmitter,0.7755,GABA
-CS20230722_CLAS_27,27 MY GABA,class,CL:0000540,neuron,32621,CS20251031_CLAS_0032,032 MY-P sen GABA,0.7788,below_80pct_same_level,neurotransmitter,0.7927,GABA-Glyc
 CS20230722_CLUS_1731,1731 ZI Pax6 Gaba_3,cluster,CL:0020003,internal globus pallidus core projecting neuron,35,CS20251031_CLUS_1952,1952 ZI_Pax6:Pou6f2:Dlk1_Gaba 7,0.6857,below_80pct_same_level,neurotransmitter,0.9429,GABA
 CS20230722_CLUS_5178,5178 CB PLI Gly-Gaba_1,cluster,CL:4042030,candelabrum cell,3023,CS20251031_CLUS_6454,6454 CB_PLI_Gly-Gaba 1,0.7099,below_80pct_same_level,class,1.0,034 CB-DCO GABA
 CS20230722_CLUS_5246,5246 Tanycyte NN_2,cluster,CL:4042017,alpha1-tanycyte,93,CS20251031_CLUS_6570,6570 Tanycyte_NN 3,0.5914,below_80pct_same_level,class,1.0,037 Astro-Epen
