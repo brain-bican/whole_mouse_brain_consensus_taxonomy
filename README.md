@@ -18,9 +18,40 @@ Built from the Allen Brain Cell (ABC) Atlas `cluster_annotation_term_set.csv` an
 9 neighborhoods, 43 classes, 414 subclasses, 1,386 supertypes and 6,721 clusters
 (8,595 cell sets across 6 labelsets, plus 22 neurotransmitter terms).
 
-> **Phase 1:** no Cell Ontology (CL) mappings — every `cell_ontology_term_id` is
-> intentionally empty. CL terms will be pulled across from the v1 whole mouse brain
-> taxonomy in a later phase.
+## Carried over from v1 (CCN20230722)
+
+Annotations have been transferred from the v1 [Whole Mouse Brain taxonomy](https://github.com/brain-bican/whole_mouse_brain_taxonomy)
+(CCN20230722) by tracing shared cells: v1 and v2 use the same ABC `cell_label`
+identifiers, and 96.7% of v1 cells (3,910,448) persist in v2. For each v1 node the
+overlap is the percentage of its shared cells that fall in a single v2 node at the
+same level.
+
+**Cell Ontology (CL) mappings** — 102 CL terms in `curation_tables/annotation.tsv`
+(`cell_ontology_term_id`), transferred where ≥80% of a v1 node's shared cells map to
+one same-level v2 node (≥100 shared cells; conflicts resolved by cell support). Every
+transferred term carries a `rationale` naming the v1 source node and the overlap %.
+
+| level | CL mappings |
+| --- | --- |
+| class | 31 |
+| subclass | 60 |
+| supertype | 5 |
+| cluster | 3 |
+| neurotransmitter | 3 |
+
+Two low-support terms (Purkinje cell, subfornical-organ tanycyte) and six generic
+`neuron` (CL:0000540) class terms were added after manual review. 18 v1 CL terms
+remain for manual curation — see [`cl_mapping/`](cl_mapping/) (`cl_transfer_applied.csv`,
+`cl_transfer_review.csv`).
+
+**Supertype provenance** — `curation_tables/annotation_transfer.tsv` records the
+best-matching v1 supertype for each v2 supertype: **751** of 1,201 v1 supertypes map at
+≥80% overlap (onto 674 distinct v2 supertypes), each with an explanatory `comment`.
+The 231 supertypes in the 60–80% band and the full mapping of all 1,201 are in
+[`supertype_mapping/`](supertype_mapping/) for review.
+
+> CL mappings are deliberately conservative (same-level, ≥80%). Class/subclass/cluster
+> transfer tables and the remaining review items are follow-up work.
 
 ## Stable release versions
 
