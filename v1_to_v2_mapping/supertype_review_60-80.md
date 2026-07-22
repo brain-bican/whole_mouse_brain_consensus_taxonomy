@@ -1,13 +1,11 @@
-# WMB v2 — supertype mappings from v1 in the 60–80% band (for review)
+# v1→v2 supertype mapping — 60–80% band (review)
 
-231 v1 supertypes whose best v2-supertype cell-overlap is **60–80%** — below the ≥80% auto-transfer threshold used to populate `annotation_transfer`. Mappings ≥80% (751) were written to `curation_tables/annotation_transfer.tsv`; full results for all 1,201 v1 supertypes are in `supertype_mapping/supertype_map_full.csv`.
-
-Overlap = % of the v1 supertype's shared cells (cell_labels present in both taxonomies) that fall in the single best-matching v2 supertype.
+231 v1 supertypes whose best v2-supertype cell-overlap is 60–80% (below the ≥80% auto-transfer threshold). ≥80% (751) are in `../curation_tables/annotation_transfer.tsv`; all 1201 v1 supertypes are in `supertype_map_full.csv`.
 
 | v1 supertype | → best v2 supertype | overlap | shared cells |
 |---|---|---|---|
-| `CS20230722_SUPT_0675` 0675 PF Fzd5 Glut_2 | `CS20251031_SUPT_0704` 0704 PF_Fzd5_Glut 1 | 80% | 2,996 |
 | `CS20230722_SUPT_1171` 1171 Astroependymal NN_3 | `CS20251031_SUPT_1326` 1326 Astroependymal_NN 3 | 80% | 506 |
+| `CS20230722_SUPT_0675` 0675 PF Fzd5 Glut_2 | `CS20251031_SUPT_0704` 0704 PF_Fzd5_Glut 1 | 80% | 2,996 |
 | `CS20230722_SUPT_0803` 0803 PAG-PPN Pax5 Sox21 Gaba_2 | `CS20251031_SUPT_0871` 0871 LDT_Pax5:Fgf7_Gaba 1 | 80% | 541 |
 | `CS20230722_SUPT_0352` 0352 MEA-BST Lhx6 Sp9 Gaba_6 | `CS20251031_SUPT_0391` 0391 MEA-BST_Lhx6:Nr2e1:Sp9_Gaba 4 | 80% | 954 |
 | `CS20230722_SUPT_0724` 0724 SPA-SPFm-SPFp-POL-PIL-PoT Sp9 Glut_7 | `CS20251031_SUPT_0706` 0706 PIL-SPFp-MRN_Sp9:Gbx2:Etv1_Glut 1 | 80% | 2,089 |
@@ -40,8 +38,8 @@ Overlap = % of the v1 supertype's shared cells (cell_labels present in both taxo
 | `CS20230722_SUPT_0564` 0564 VMH Fezf1 Glut_2 | `CS20251031_SUPT_0531` 0531 VMH_Fezf1_Glut 2 | 78% | 929 |
 | `CS20230722_SUPT_0743` 0743 PAG Pou4f1 Ebf2 Glut_7 | `CS20251031_SUPT_0737` 0737 PAG_Pou4f1:Barhl1:Lef1_Glut 2 | 78% | 231 |
 | `CS20230722_SUPT_0991` 0991 CU-ECU-SPVI Foxb1 Glut_4 | `CS20251031_SUPT_1047` 1047 MV-SPIV_Foxd3:Ebf3_Glut 1 | 78% | 95 |
-| `CS20230722_SUPT_0780` 0780 CUN-PPN Evx2 Meis2 Glut_5 | `CS20251031_SUPT_0931` 0931 CUN-PPN_Evx2:Bnc2_Glut 2 | 78% | 259 |
 | `CS20230722_SUPT_1085` 1085 PRP Otp Gly-Gaba_3 | `CS20251031_SUPT_1237` 1237 PRP_Otp:Hmx2_Gly-Gaba 1 | 78% | 719 |
+| `CS20230722_SUPT_0780` 0780 CUN-PPN Evx2 Meis2 Glut_5 | `CS20251031_SUPT_0931` 0931 CUN-PPN_Evx2:Bnc2_Glut 2 | 78% | 259 |
 | `CS20230722_SUPT_0711` 0711 MRN Pou3f1 C1ql4 Glut_2 | `CS20251031_SUPT_0724` 0724 APN-MRN_Tfap2d:Irx2_Glut 5 | 78% | 218 |
 | `CS20230722_SUPT_0280` 0280 STR D2 Gaba_7 | `CS20251031_SUPT_0288` 0288 CEA-BST_Six3:Cyp26b1_Gaba 5 | 78% | 80 |
 | `CS20230722_SUPT_1048` 1048 CS-PRNr-DR En1 Sox2 Gaba_2 | `CS20251031_SUPT_0876` 0876 CS-PRNr-DR_Ikzf1_Gaba 2 | 77% | 586 |
@@ -180,8 +178,8 @@ Overlap = % of the v1 supertype's shared cells (cell_labels present in both taxo
 | `CS20230722_SUPT_0270` 0270 STR D1 Gaba_6 | `CS20251031_SUPT_0307` 0307 STR_D1_Gaba 9 | 67% | 10,380 |
 | `CS20230722_SUPT_0031` 0031 L2/3 IT CTX Glut_3 | `CS20251031_SUPT_0004` 0004 L2/3-IT-CTX_Glut 2 | 67% | 12,588 |
 | `CS20230722_SUPT_0075` 0075 CA3 Glut_1 | `CS20251031_SUPT_0112` 0112 CA3_Glut 1 | 66% | 752 |
-| `CS20230722_SUPT_0126` 0126 L5 NP CTX Glut_5 | `CS20251031_SUPT_0143` 0143 L5-NP-CTX_Glut 5 | 66% | 768 |
 | `CS20230722_SUPT_0156` 0156 OB-in Frmd7 Gaba_7 | `CS20251031_SUPT_0174` 0174 OB-in_Frmd7:Cpa6_Gaba 5 | 66% | 698 |
+| `CS20230722_SUPT_0126` 0126 L5 NP CTX Glut_5 | `CS20251031_SUPT_0143` 0143 L5-NP-CTX_Glut 5 | 66% | 768 |
 | `CS20230722_SUPT_0659` 0659 TH Prkcd Grin2c Glut_6 | `CS20251031_SUPT_0689` 0689 TH_Prkcd:Grin2c:Hs3st1_Glut 4 | 66% | 10,462 |
 | `CS20230722_SUPT_1023` 1023 MDRNd Bves Glut_1 | `CS20251031_SUPT_1093` 1093 MDRN_Hmx2_Glut 3 | 66% | 140 |
 | `CS20230722_SUPT_0098` 0098 SUB-ProS Glut_3 | `CS20251031_SUPT_0097` 0097 SUB-ProS_Glut 2 | 66% | 1,080 |

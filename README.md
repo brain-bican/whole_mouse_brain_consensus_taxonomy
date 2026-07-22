@@ -44,14 +44,16 @@ Two low-support terms (Purkinje cell, subfornical-organ tanycyte) and six generi
 remain for manual curation — see [`cl_mapping/`](cl_mapping/) (`cl_transfer_applied.csv`,
 `cl_transfer_review.csv`).
 
-**Supertype provenance** — `curation_tables/annotation_transfer.tsv` records the
-best-matching v1 supertype for each v2 supertype: **751** of 1,201 v1 supertypes map at
-≥80% overlap (onto 674 distinct v2 supertypes), each with an explanatory `comment`.
-The 231 supertypes in the 60–80% band and the full mapping of all 1,201 are in
-[`supertype_mapping/`](supertype_mapping/) for review.
+**Node provenance (all levels)** — `curation_tables/annotation_transfer.tsv` records, for
+each v2 node, the best-matching v1 node at the same level where **≥80%** of the v1 node's
+shared cells map across (each with an explanatory `comment`): **3,105** transfers —
+28 class, 274 subclass, 751 supertype, 2,052 cluster — onto 2,817 distinct v2 nodes.
+Nodes in the 60–80% band and the full mapping of every v1 node (per level) are in
+[`v1_to_v2_mapping/`](v1_to_v2_mapping/) for review.
 
-> CL mappings are deliberately conservative (same-level, ≥80%). Class/subclass/cluster
-> transfer tables and the remaining review items are follow-up work.
+> Transfers reflect transcriptomic cell-overlap only, not anatomical/spatial evidence.
+> Specific CL terms that don't map cleanly (incl. spatially-defined types) are catalogued
+> in [`cl_mapping/v1_specific_cl_transfer_report.md`](cl_mapping/v1_specific_cl_transfer_report.md).
 
 ## Stable release versions
 
