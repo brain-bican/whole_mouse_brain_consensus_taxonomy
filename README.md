@@ -22,33 +22,35 @@ Built from the Allen Brain Cell (ABC) Atlas `cluster_annotation_term_set.csv` an
 
 Annotations have been transferred from the v1 [Whole Mouse Brain taxonomy](https://github.com/brain-bican/whole_mouse_brain_taxonomy)
 (CCN20230722) by tracing shared cells: v1 and v2 use the same ABC `cell_label`
-identifiers, and 96.7% of v1 cells (3,910,448) persist in v2. For each v1 node the
-overlap is the percentage of its shared cells that fall in a single v2 node at the
-same level.
+identifiers, and 96.7% of v1 cells (3,910,448) persist in v2. Each v1 node is matched
+to its best same-level v2 node by **F1** — the harmonic mean of recall (fraction of the
+v1 node's shared cells in the v2 node) and precision (fraction of the v2 node's
+*v1-derived* cells that come from that v1 node). F1 ≥ 0.8 is required to transfer. (This
+replaced an earlier recall-only ≥80% rule, which over-mapped small v1 types absorbed into
+larger v2 nodes; F1 yields near 1:1 mappings.)
 
-**Cell Ontology (CL) mappings** — 102 CL terms in `curation_tables/annotation.tsv`
-(`cell_ontology_term_id`), transferred where ≥80% of a v1 node's shared cells map to
-one same-level v2 node (≥100 shared cells; conflicts resolved by cell support). Every
-transferred term carries a `rationale` naming the v1 source node and the overlap %.
+**Cell Ontology (CL) mappings** — 108 CL terms in `curation_tables/annotation.tsv`
+(`cell_ontology_term_id`): 103 transferred at F1 ≥ 0.8, plus 5 generic `neuron`
+(CL:0000540) class terms kept as a manual curator decision (valid on any neuronal node
+regardless of F1). Each carries a `rationale` naming the v1 source and its F1/recall/precision.
 
 | level | CL mappings |
 | --- | --- |
 | class | 31 |
-| subclass | 60 |
-| supertype | 5 |
-| cluster | 3 |
+| subclass | 62 |
+| supertype | 6 |
+| cluster | 6 |
 | neurotransmitter | 3 |
 
-Two low-support terms (Purkinje cell, subfornical-organ tanycyte) and six generic
-`neuron` (CL:0000540) class terms were added after manual review. 18 v1 CL terms
-remain for manual curation — see [`cl_mapping/`](cl_mapping/) (`cl_transfer_applied.csv`,
-`cl_transfer_review.csv`).
+12 v1 CL terms fall below F1 ≥ 0.8 and remain for manual curation — see
+[`cl_mapping/`](cl_mapping/) (`cl_transfer_applied.csv`, `cl_transfer_review.csv`,
+`v1_specific_cl_transfer_report.md`).
 
 **Node provenance (all levels)** — `curation_tables/annotation_transfer.tsv` records, for
-each v2 node, the best-matching v1 node at the same level where **≥80%** of the v1 node's
-shared cells map across (each with an explanatory `comment`): **3,105** transfers —
-28 class, 274 subclass, 751 supertype, 2,052 cluster — onto 2,817 distinct v2 nodes.
-Nodes in the 60–80% band and the full mapping of every v1 node (per level) are in
+each v2 node, the best-F1 v1 node at the same level where **F1 ≥ 0.8** (each with an
+explanatory `comment` giving F1/recall/precision and the share of the whole v2 node):
+**2,033** transfers — 29 class, 268 subclass, 596 supertype, 1,140 cluster. Nodes in the
+F1 0.6–0.8 band and the full mapping of every v1 node (per level) are in
 [`v1_to_v2_mapping/`](v1_to_v2_mapping/) for review.
 
 > Transfers reflect transcriptomic cell-overlap only, not anatomical/spatial evidence.

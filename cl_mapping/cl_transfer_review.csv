@@ -1,19 +1,13 @@
-v1_acc,v1_label,level,CL,CL_term,shared_cells,v2_target,v2_target_name,same_level_frac,reason,best_level,best_frac,best_v2_name
-CS20230722_CLUS_1731,1731 ZI Pax6 Gaba_3,cluster,CL:0020003,internal globus pallidus core projecting neuron,35,CS20251031_CLUS_1952,1952 ZI_Pax6:Pou6f2:Dlk1_Gaba 7,0.6857,below_80pct_same_level,neurotransmitter,0.9429,GABA
-CS20230722_CLUS_5178,5178 CB PLI Gly-Gaba_1,cluster,CL:4042030,candelabrum cell,3023,CS20251031_CLUS_6454,6454 CB_PLI_Gly-Gaba 1,0.7099,below_80pct_same_level,class,1.0,034 CB-DCO GABA
-CS20230722_CLUS_5246,5246 Tanycyte NN_2,cluster,CL:4042017,alpha1-tanycyte,93,CS20251031_CLUS_6570,6570 Tanycyte_NN 3,0.5914,below_80pct_same_level,class,1.0,037 Astro-Epen
-CS20230722_CLUS_5249,5249 Tanycyte NN_2,cluster,CL:4042019,beta1-tanycyte,235,CS20251031_CLUS_6575,6575 Tanycyte_NN 4,0.6213,below_80pct_same_level,neurotransmitter,1.0,NN
-CS20230722_CLUS_5250,5250 Tanycyte NN_3,cluster,CL:4042020,beta2-tanycyte,41,CS20251031_CLUS_6582,6582 Tanycyte_NN 5,0.7317,below_80pct_same_level,neurotransmitter,1.0,NN
-CS20230722_NEUR_Chol,Chol,neurotransmitter,CL:0000108,cholinergic neuron,6939,CS20251031_NEUR_0005,Glut-Chol,0.3777,below_80pct_same_level,class,0.6436,018 MH-LH Glut
-CS20230722_NEUR_Dopa,Dopa,neurotransmitter,CL:0000700,dopaminergic neuron,9242,CS20251031_NEUR_0002,GABA,0.3411,below_80pct_same_level,class,0.4623,022 MB Dopa
-CS20230722_NEUR_Nora,Nora,neurotransmitter,CL:0008025,noradrenergic neuron,625,CS20251031_NEUR_0001,Glut,0.856,conflict_loser(v2 node claimed by higher-support v1 term),class,0.9984,025 MY-P sen Glut
-CS20230722_NEUR_Sero,Sero,neurotransmitter,CL:0000850,serotonergic neuron,1436,CS20251031_NEUR_0018,Glut-Sero,0.4276,below_80pct_same_level,class,0.9972,023 MB-HB Sero
-CS20230722_SUBC_003,003 L5/6 IT TPE-ENT Glut,subclass,CL:4023008,intratelencephalic-projecting glutamatergic cortical neuron,11455,CS20251031_SUBC_0006,006 L5/6-IT-TPE-ENT_Glut,0.7211,below_80pct_same_level,class,0.9997,001 IT-ET Glut
-CS20230722_SUBC_005,005 L5 IT CTX Glut,subclass,CL:4030064,L5 intratelencephalic projecting glutamatergic neuron,63453,CS20251031_SUBC_0004,004 L5-IT-CTX_Glut,0.7242,below_80pct_same_level,neurotransmitter,1.0,Glut
-CS20230722_SUBC_019,019 L2/3 IT PPP Glut,subclass,CL:4030059,L2/3 intratelencephalic projecting glutamatergic neuron,28002,CS20251031_SUBC_0020,020 L2/3-IT-PPP-an_Glut,0.7213,below_80pct_same_level,class,0.9994,001 IT-ET Glut
-CS20230722_SUBC_029,029 L6b CTX Glut,subclass,CL:4023038,L6b glutamatergic cortical neuron,19371,CS20251031_SUBC_0034,034 L6b-CTX_Glut,0.7262,below_80pct_same_level,neurotransmitter,0.9999,Glut
-CS20230722_SUBC_038,038 DG-PIR Ex IMN,subclass,CL:4042028,immature neuron,1997,CS20251031_SUBC_0044,044 DG_Glut-IMN,0.6425,below_80pct_same_level,class,0.997,004 DG-IMN Glut
-CS20230722_SUBC_332,332 SMC NN,subclass,CL:0000359,vascular associated smooth muscle cell,14227,CS20251031_SUBC_0406,406 SMC_NN,0.7969,below_80pct_same_level,class,1.0,041 Vascular
-CS20230722_SUBC_336,336 Monocytes NN,subclass,CL:0000576,monocyte,26,CS20251031_SUBC_0411,411 Neutrophils_NN,0.8846,low_support(<100 shared cells),class,1.0,042 Immune
-CS20230722_SUPT_1182,1182 NFOL NN_2,supertype,CL:4072001,newly formed oligodendrocyte,3119,CS20251031_SUPT_1347,1347 Oligo_NN NFOL,0.7413,below_80pct_same_level,class,0.9997,039 OPC-Oligo
-CS20230722_SUPT_1183,1183 MFOL NN_3,supertype,CL:4072002,myelin-forming oligodendrocyte,7314,CS20251031_SUPT_1346,1346 Oligo_NN MOL,0.5049,below_80pct_same_level,class,1.0,039 OPC-Oligo
+v1_acc,level,CL,CL_term,best_v2,best_v2_name,f1,recall,precision,shared
+CS20230722_CLUS_5246,cluster,CL:4042017,alpha1-tanycyte,CS20251031_CLUS_6570,6570 Tanycyte_NN 3,0.4783,0.5914,0.4015,93
+CS20230722_CLUS_5249,cluster,CL:4042019,beta1-tanycyte,CS20251031_CLUS_6575,6575 Tanycyte_NN 4,0.7604,0.6213,0.9799,235
+CS20230722_NEUR_Chol,neurotransmitter,CL:0000108,cholinergic neuron,CS20251031_NEUR_0005,Glut-Chol,0.5432,0.3777,0.9664,6939
+CS20230722_NEUR_Dopa,neurotransmitter,CL:0000700,dopaminergic neuron,CS20251031_NEUR_0008,Dopa,0.3764,0.2338,0.9652,9242
+CS20230722_NEUR_Nora,neurotransmitter,CL:0008025,noradrenergic neuron,CS20251031_NEUR_0010,Glut-GABA-Dopa,0.0632,0.0576,0.0699,625
+CS20230722_NEUR_Sero,neurotransmitter,CL:0000850,serotonergic neuron,CS20251031_NEUR_0018,Glut-Sero,0.5915,0.4276,0.9594,1436
+CS20230722_SUBC_003,subclass,CL:4023008,intratelencephalic-projecting glutamatergic cortical neuron,CS20251031_SUBC_0006,006 L5/6-IT-TPE-ENT_Glut,0.7237,0.7211,0.7263,11455
+CS20230722_SUBC_005,subclass,CL:4030064,L5 intratelencephalic projecting glutamatergic neuron,CS20251031_SUBC_0004,004 L5-IT-CTX_Glut,0.6406,0.7242,0.5744,63453
+CS20230722_SUBC_029,subclass,CL:4023038,L6b glutamatergic cortical neuron,CS20251031_SUBC_0034,034 L6b-CTX_Glut,0.7817,0.7262,0.8463,19371
+CS20230722_SUBC_038,subclass,CL:4042028,immature neuron,CS20251031_SUBC_0044,044 DG_Glut-IMN,0.7673,0.6425,0.9525,1997
+CS20230722_SUBC_336,subclass,CL:0000576,monocyte,CS20251031_SUBC_0411,411 Neutrophils_NN,0.7667,0.8846,0.6765,26
+CS20230722_SUPT_1183,supertype,CL:4072002,myelin-forming oligodendrocyte,CS20251031_SUPT_1345,1345 Oligo_NN MFOL,0.6281,0.4848,0.8916,7314
