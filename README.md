@@ -57,6 +57,33 @@ F1 0.6–0.8 band and the full mapping of every v1 node (per level) are in
 > Specific CL terms that don't map cleanly (incl. spatially-defined types) are catalogued
 > in [`cl_mapping/v1_specific_cl_transfer_report.md`](cl_mapping/v1_specific_cl_transfer_report.md).
 
+## Stability reports
+
+[`stability/`](stability/) scores how reproducible each v2 node is across the **two
+independent atlases the consensus was built from** — the AIBS scRNA taxonomy (= v1) and the
+Broad / Macosko lab snRNA atlas ([Langlieb et al. 2023](https://pubmed.ncbi.nlm.nih.gov/38092915/)).
+Because the consensus was clustered *de novo* (scVI integration, not label transfer), agreement
+is genuine cross-lab, cross-assay, cross-pipeline reproduction. Each node carries:
+
+- `v1_f1` — reproduction of the AIBS/v1 partition (v1 → v2 F1);
+- `macosko_frac` — fraction of the node contributed by independent Broad snRNA cells (how much
+  independent data is available to test it);
+- `broad_recall_loose` / `broad_f1_strict` — reproduction in the Broad atlas (loose containment
+  and strict symmetric F1);
+- `composite` — an aggregate score, and a `tier` (`A_triangulated` … `E_weak_v1`).
+
+Files: [`stability/cluster_stability.tsv`](stability/cluster_stability.tsv) (native level — the
+Broad annotation is cluster-only), with [`subclass_stability.tsv`](stability/subclass_stability.tsv)
+and [`supertype_stability.tsv`](stability/supertype_stability.tsv) roll-ups. Of 6,721 clusters,
+473 are triangulated (reproduced in both atlases). See
+[`stability/README.md`](stability/README.md) for the composite formula, tier definitions, and the
+important caveats (Broad data is downsampled, Broad is coarser and cluster-only, and v1↔v2 is not
+fully independent). The Broad signals derive from an external Macosko download and are not
+redistributed here.
+
+> These reports are decision-support for what might merit promotion to the Cell Ontology; they
+> measure reproducibility, not biological definability, and are not themselves CL assertions.
+
 ## Stable release versions
 
 The latest version of the taxonomy can always be found at:
